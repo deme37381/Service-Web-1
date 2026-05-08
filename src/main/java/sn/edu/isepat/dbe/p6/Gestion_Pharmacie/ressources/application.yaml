@@ -1,0 +1,6 @@
+spring:
+  profiles:
+    active: ${PROFILE:postgres}
+
+  config:
+    import: optional:classpath:configuration-${APPRENTISSANT}.yaml
